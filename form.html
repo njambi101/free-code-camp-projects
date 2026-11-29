@@ -58,14 +58,22 @@
         const output = document.getElementById("output");
         let isError = false;
 
-       const cleanInputString = (str) => {
-        const regex = /[\+-\s]/g;
+        const cleanInputString = (str) => {
+             const regex = /[+-\s]/g;
+             return str.replace(regex, '')
+       
        }
-
-       const patt = /Geeks/s
+       console.log(cleanInputString("1+2-4"))
+        //let redy = regex.replace(/+\-\s/g, " ")
+        //console.log(redy)
+      /* let names = "greg"
+       let n = names.replace(/g/g, "1")
+       console.log(n)*/
+       
+       /*const patt = /Geeks/s
        const s1 = "geeks forGeeks"
        const s2 = "forgeeks"
-       console.log(patt.test(s1))
+       console.log(patt.test(s1))*/
 
 
     </script>
