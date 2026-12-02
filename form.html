@@ -63,7 +63,16 @@
              return str.replace(regex, '')
        
        }
-       console.log(cleanInputString("1+2-4"))
+
+       const isInvalidInput = (str) => {
+            const regex = /\d+e\d+/i;
+            return str.match(regex)
+       }
+
+       function addEntry(){
+        const category = entryDropdown.value;
+       }
+       //console.log(entryDropdown.value)
         //let redy = regex.replace(/+\-\s/g, " ")
         //console.log(redy)
       /* let names = "greg"
